@@ -1,0 +1,32 @@
+<!doctype html><html lang="en"><meta charset="utf-8"><title>Mixed ploidy QC</title><style>body{font:16px system-ui;max-width:800px;margin:50px auto;padding:20px}pre{background:#f0f4f6;padding:20px;white-space:pre-wrap}</style><h1>Mixed-ploidy genomic QC</h1><p>Native allele counts; no pseudodiploid conversion. PASS indicates computational completion, not biological suitability.</p><pre>{
+  &quot;version&quot;: &quot;0.1.0&quot;,
+  &quot;status&quot;: &quot;PASS&quot;,
+  &quot;counts&quot;: {
+    &quot;input&quot;: 5,
+    &quot;retained&quot;: 2,
+    &quot;mac&quot;: 1,
+    &quot;call_rate&quot;: 1,
+    &quot;not_biallelic_snp&quot;: 1
+  },
+  &quot;samples&quot;: 4,
+  &quot;ploidy_counts&quot;: {
+    &quot;1&quot;: 2,
+    &quot;2&quot;: 2
+  },
+  &quot;parameters&quot;: {
+    &quot;input&quot;: &quot;PORTFOLIO_ROOT/mixed-ploidy-genomics/examples/demo/input.vcf&quot;,
+    &quot;samples&quot;: &quot;PORTFOLIO_ROOT/mixed-ploidy-genomics/examples/demo/samples.tsv&quot;,
+    &quot;out&quot;: &quot;PORTFOLIO_ROOT/resultados/validacion_portafolio_20261208_131451_fEcKgS/P06/demo&quot;,
+    &quot;min_dp&quot;: 8,
+    &quot;min_gq&quot;: 20,
+    &quot;min_call_rate&quot;: 0.75,
+    &quot;min_stratum_call_rate&quot;: 0,
+    &quot;min_mac&quot;: 1,
+    &quot;allow_unfiltered&quot;: false
+  },
+  &quot;input_sha256&quot;: {
+    &quot;input&quot;: &quot;9ff50444bf57d51a7a5c1af7fbfaab35392eb4ee1a830b4ad6e97a9f4cd94284&quot;,
+    &quot;samples&quot;: &quot;61694afa00abe8f473a230857d96a56f1aaf7f864265c3d736c7e9839529cef9&quot;
+  },
+  &quot;python&quot;: &quot;3.14.4&quot;
+}</pre></html>

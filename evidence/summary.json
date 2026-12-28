@@ -1,0 +1,32 @@
+{
+  "version": "0.1.0",
+  "status": "PASS",
+  "counts": {
+    "input": 5,
+    "retained": 2,
+    "mac": 1,
+    "call_rate": 1,
+    "not_biallelic_snp": 1
+  },
+  "samples": 4,
+  "ploidy_counts": {
+    "1": 2,
+    "2": 2
+  },
+  "parameters": {
+    "input": "PORTFOLIO_ROOT/mixed-ploidy-genomics/examples/demo/input.vcf",
+    "samples": "PORTFOLIO_ROOT/mixed-ploidy-genomics/examples/demo/samples.tsv",
+    "out": "PORTFOLIO_ROOT/resultados/validacion_portafolio_20261208_131451_fEcKgS/P06/demo",
+    "min_dp": 8,
+    "min_gq": 20,
+    "min_call_rate": 0.75,
+    "min_stratum_call_rate": 0,
+    "min_mac": 1,
+    "allow_unfiltered": false
+  },
+  "input_sha256": {
+    "input": "9ff50444bf57d51a7a5c1af7fbfaab35392eb4ee1a830b4ad6e97a9f4cd94284",
+    "samples": "61694afa00abe8f473a230857d96a56f1aaf7f864265c3d736c7e9839529cef9"
+  },
+  "python": "3.14.4"
+}

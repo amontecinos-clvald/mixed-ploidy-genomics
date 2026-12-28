@@ -1,0 +1,6 @@
+chrom	pos	status	reason	AC	AN	NS	call_rate	allele_call_rate	MAC	MAF
+toy	10	KEEP	retained	2	6	4	1	1	2	0.3333333333
+toy	20	KEEP	retained	3	5	3	0.75	0.8333333333	2	0.4
+toy	30	DROP	mac	0	6	4	1	1	0	0
+toy	40	DROP	call_rate	2	3	2	0.5	0.5	1	0.3333333333
+toy	50	DROP	not_biallelic_snp	.	.	.	.	.	.	.

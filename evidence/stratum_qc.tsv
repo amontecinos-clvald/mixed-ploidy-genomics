@@ -1,0 +1,17 @@
+chrom	pos	group	ploidy	samples	AC	AN	NS	call_rate
+toy	10	A	1	1	1	1	1	1
+toy	10	A	2	1	1	2	1	1
+toy	10	B	1	1	0	1	1	1
+toy	10	B	2	1	0	2	1	1
+toy	20	A	1	1	0	0	0	0
+toy	20	A	2	1	2	2	1	1
+toy	20	B	1	1	0	1	1	1
+toy	20	B	2	1	1	2	1	1
+toy	30	A	1	1	0	1	1	1
+toy	30	A	2	1	0	2	1	1
+toy	30	B	1	1	0	1	1	1
+toy	30	B	2	1	0	2	1	1
+toy	40	A	1	1	1	1	1	1
+toy	40	A	2	1	0	0	0	0
+toy	40	B	1	1	0	0	0	0
+toy	40	B	2	1	1	2	1	1

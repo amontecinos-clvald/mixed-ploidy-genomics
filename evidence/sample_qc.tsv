@@ -1,0 +1,5 @@
+sample	ploidy	group	called	missing	dp_missing_or_invalid	dp_low	gq_missing_or_invalid	gq_low
+H1	1	A	3	0	0	1	0	0
+D1	2	A	3	1	0	0	0	0
+H2	1	B	3	1	0	0	0	0
+D2	2	B	4	0	0	0	0	0
